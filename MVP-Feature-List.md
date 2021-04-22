@@ -1,5 +1,4 @@
 # MVP Feature List
-CraniumLand is our clone taken inspiration from BrainScape. It will be a study website with the use of flashcards for repetition studying.
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
