@@ -46,6 +46,17 @@ While on any page of the site:
           - When card is created, we stay on the `/deckname` page
 
 ### Delete Deck
- - As a logged in user, and viewing `/deckname`, I will see a button to 'Delete Deck' to be able to delete a deck that I have created.
- - As a logged in user, and viewing a card, I want to be able to delete a card so that I can have my deck be the way I want it to be
+- As a logged in user, and viewing `/deckname`, I will see a button to 'Delete Deck' to be able to delete a deck that I have created.
+  - When I delete a deck, I want to be redirected to the home page so I can create another deck or browse a deck to study.
+- As a logged in user, and viewing a card, I want to be able to delete a card so that I can have my deck be the way I want it to be.
+  - When I delete a card, I want to be redirected to the next newest card in the order/sequence 
 
+### Study Deck
+- When I click on a deck, I will be redirected to the newest card in the deck to begin studying
+- I will advance through the deck by clicking 'Show Answer' and 'Next Question'
+  - When I am on the last card, I will see two buttons to continue my time on the site: a 'Start From Beginning" button to study this same deck again, and a 'Return to My Search" button to be redirected to my initial search so I can find other decks to study.
+
+## 3. Search / Find Deck
+- As a user that is logged in or logged out, I want to be able to search for decks by tags using either the tag list displayed on home page or the search bar
+  - When I type into the search bar and hit 'Search' or 'Enter', I will be redirected to a search results page with the decks that have my search term as a tag or in the title
+  - When I click a tag from the list, I will be redirected to a search results page with the decks that have been tagged with the tag I clicked
