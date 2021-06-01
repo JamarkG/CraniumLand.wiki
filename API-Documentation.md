@@ -8,7 +8,7 @@ Our application implements the following API routes to allow uses to interact wi
   - `GET /api/decks/`
 - Decks can be created and added to our database
   - `POST /api/decks/`
-- Singular decks can be deleted without a refresh
+- Singular decks can be deleted without a refresh, this method will also delete all cards found in the deck to prevent errors
   - `DELETE /api/decks/:id/delete`
 
 ## Card Routes
