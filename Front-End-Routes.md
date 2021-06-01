@@ -17,4 +17,4 @@ This is our primary study tool in our application. Cards will be rendered with b
 
 ## `/search/:term`
 On this route users will find a list of decks that contain the term entered into the search bar.
--`GET /search/:term`
+- `GET /search/:term`
