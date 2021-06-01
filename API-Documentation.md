@@ -17,7 +17,7 @@ Our application implements the following API routes to allow uses to interact wi
 - Users can create cards to be associated with a deck
   - `POST /api/decks/:id`
 - Cards can be deleted without a refresh
-  - `DELETE `/api/decks/:deckId/cards/:cardId/delete 
+  - `DELETE /api/decks/:deckId/cards/:cardId/delete` 
 
 
 
