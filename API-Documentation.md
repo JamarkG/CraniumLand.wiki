@@ -12,7 +12,7 @@ Our application implements the following API routes to allow uses to interact wi
   - `DELETE /api/decks/:id/delete`
 
 ## Card Routes
-- A list of cards will be returned
+- A list of cards will be returned as well as the deck information, to reduce the number of calls needed to be made in our study screen
   - `GET /api/decks/:id`
 - Users can create cards to be associated with a deck
   - `POST /api/decks/:id`
